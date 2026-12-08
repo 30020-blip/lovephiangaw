@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ผลงานและโครงงาน | อนาวิล ปานนอก</title>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@500;600;700&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = { theme: { extend: {
+      colors: { navy: { DEFAULT: '#0B1F4B', 700: '#1B3A7A', 100: '#E8EDF8' } },
+      fontFamily: { sans: ['Sarabun', 'sans-serif'], head: ['Prompt', 'sans-serif'] }
+    } } }
+  </script>
+</head>
+<body class="font-sans text-slate-700 bg-white">
+
+<!-- ===== NAVBAR (เหมือนกันทุกหน้า) ===== -->
+<header class="bg-navy sticky top-0 z-40 shadow">
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+    <a href="index.html" class="font-head font-semibold text-white">อนาวิล ปานนอก</a>
+    <button id="menuBtn" class="md:hidden text-white text-2xl" aria-label="เปิดเมนู">☰</button>
+    <nav id="menu" class="hidden md:flex flex-col md:flex-row gap-1 absolute md:static top-16 left-0 right-0 bg-navy p-3 md:p-0">
+      <a href="index.html" class="px-4 py-2 rounded-md text-white/80 hover:text-white hover:bg-navy-700">หน้าแรก</a>
+      <a href="about.html" class="px-4 py-2 rounded-md text-white/80 hover:text-white hover:bg-navy-700">ประวัติ</a>
+      <a href="projects.html" class="px-4 py-2 rounded-md bg-white text-navy font-medium">ผลงาน</a>
+      <a href="activities.html" class="px-4 py-2 rounded-md text-white/80 hover:text-white hover:bg-navy-700">กิจกรรม</a>
+      <a href="contact.html" class="px-4 py-2 rounded-md text-white/80 hover:text-white hover:bg-navy-700">ติดต่อ</a>
+    </nav>
+  </div>
+</header>
+
+<main class="max-w-6xl mx-auto px-4 py-14">
+  <h1 class="font-head text-3xl md:text-4xl font-bold text-navy mb-6">ผลงานและโครงงาน</h1>
+
+  <!-- ปุ่มกรองหมวดหมู่ -->
+  <div class="flex flex-wrap gap-2 mb-8" id="filters">
+    <button data-f="all" class="filter-btn px-5 py-2 rounded-full bg-navy text-white font-medium">ทั้งหมด</button>
+    <button data-f="academic" class="filter-btn px-5 py-2 rounded-full bg-navy-100 text-navy font-medium">วิชาการ</button>
+    <button data-f="creative" class="filter-btn px-5 py-2 rounded-full bg-navy-100 text-navy font-medium">กิจกรรม/สร้างสรรค์</button>
+  </div>
+
+  <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6" id="grid">
+
+    <article class="card border border-slate-200 rounded-2xl overflow-hidden flex flex-col" data-cat="academic" data-title="น้ำยาล้างจานจากเปลือกส้ม" data-desc="โครงงานวิทยาศาสตร์ศึกษาสารสกัดจากเปลือกส้มเพื่อทำน้ำยาล้างจานที่ย่อยสลายได้ ทดสอบประสิทธิภาพเทียบกับผลิตภัณฑ์ในท้องตลาด 3 ยี่ห้อ ได้รางวัลชนะเลิศระดับโรงเรียน">
+      <!-- เปลี่ยนเป็นรูปผลงานที่ 1: images/project-1.jpg -->
+      <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=800&q=80" alt="โครงงานวิทยาศาสตร์" class="w-full aspect-video object-cover">
+      <div class="p-5 flex flex-col flex-1"><span class="text-xs font-medium text-navy-700">วิชาการ</span><h3 class="font-head font-semibold text-navy mt-1">น้ำยาล้างจานจากเปลือกส้ม</h3><p class="text-sm mt-1 flex-1">โครงงานวิทยาศาสตร์ ชนะเลิศระดับโรงเรียน</p><button class="open-modal mt-4 w-full py-2 rounded-lg bg-navy text-white hover:bg-navy-700">ดูรายละเอียด</button></div>
+    </article>
+
+    <article class="card border border-slate-200 rounded-2xl overflow-hidden flex flex-col" data-cat="academic" data-title="แอปจัดการการบ้าน" data-desc="เว็บแอปบันทึกการบ้านและกำหนดส่ง พัฒนาด้วย HTML, Tailwind CSS และ JavaScript มีการแจ้งเตือนงานใกล้ครบกำหนด ใช้งานจริงกับเพื่อนในห้อง 30 คน">
+      <!-- เปลี่ยนเป็นรูปผลงานที่ 2: images/project-2.jpg -->
+      <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=80" alt="แอปจัดการการบ้าน" class="w-full aspect-video object-cover">
+      <div class="p-5 flex flex-col flex-1"><span class="text-xs font-medium text-navy-700">วิชาการ</span><h3 class="font-head font-semibold text-navy mt-1">แอปจัดการการบ้าน</h3><p class="text-sm mt-1 flex-1">เว็บแอปช่วยติดตามงานและกำหนดส่ง</p><button class="open-modal mt-4 w-full py-2 rounded-lg bg-navy text-white hover:bg-navy-700">ดูรายละเอียด</button></div>
+    </article>
+
+    <article class="card border border-slate-200 rounded-2xl overflow-hidden flex flex-col" data-cat="academic" data-title="เกมฝึกคณิตศาสตร์ด้วย Python" data-desc="เกมโจทย์คณิตศาสตร์ปรับระดับความยากอัตโนมัติ เขียนด้วย Python ใช้ฝึกเตรียมสอบ TGAT/TPAT และสถิติคะแนนของผู้เล่น">
+      <!-- เปลี่ยนเป็นรูปผลงานที่ 3: images/project-3.jpg -->
+      <img src="https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?auto=format&fit=crop&w=800&q=80" alt="เขียนโปรแกรม Python" class="w-full aspect-video object-cover">
+      <div class="p-5 flex flex-col flex-1"><span class="text-xs font-medium text-navy-700">วิชาการ</span><h3 class="font-head font-semibold text-navy mt-1">เกมฝึกคณิตศาสตร์ด้วย Python</h3><p class="text-sm mt-1 flex-1">โจทย์ปรับระดับความยากอัตโนมัติ</p><button class="open-modal mt-4 w-full py-2 rounded-lg bg-navy text-white hover:bg-navy-700">ดูรายละเอียด</button></div>
+    </article>
+
+    <article class="card border border-slate-200 rounded-2xl overflow-hidden flex flex-col" data-cat="creative" data-title="โครงการจิตอาสาสอนน้องอ่านเขียน" data-desc="ริเริ่มและเป็นหัวหน้าโครงการสอนอ่านเขียนให้เด็กประถมในชุมชน รวบรวมอาสาสมัคร 15 คน จัดกิจกรรมทุกเสาร์ รวมกว่า 60 ชั่วโมง">
+      <!-- เปลี่ยนเป็นรูปผลงานที่ 4: images/project-4.jpg -->
+      <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=800&q=80" alt="จิตอาสา" class="w-full aspect-video object-cover">
+      <div class="p-5 flex flex-col flex-1"><span class="text-xs font-medium text-navy-700">กิจกรรม/สร้างสรรค์</span><h3 class="font-head font-semibold text-navy mt-1">จิตอาสาสอนน้องอ่านเขียน</h3><p class="text-sm mt-1 flex-1">หัวหน้าโครงการ อาสาสมัคร 15 คน</p><button class="open-modal mt-4 w-full py-2 rounded-lg bg-navy text-white hover:bg-navy-700">ดูรายละเอียด</button></div>
+    </article>
+
+    <article class="card border border-slate-200 rounded-2xl overflow-hidden flex flex-col" data-cat="creative" data-title="สารคดีสั้น: ชุมชนริมคลอง" data-desc="ผลิตสารคดีสั้น 8 นาทีเกี่ยวกับวิถีชีวิตชุมชนริมคลอง รับผิดชอบการถ่ายทำ ตัดต่อ และเขียนบท ได้รับคัดเลือกฉายในงานโรงเรียน">
+      <!-- เปลี่ยนเป็นรูปผลงานที่ 5: images/project-5.jpg -->
+      <img src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?auto=format&fit=crop&w=800&q=80" alt="สารคดีสั้น" class="w-full aspect-video object-cover">
+      <div class="p-5 flex flex-col flex-1"><span class="text-xs font-medium text-navy-700">กิจกรรม/สร้างสรรค์</span><h3 class="font-head font-semibold text-navy mt-1">สารคดีสั้น: ชุมชนริมคลอง</h3><p class="text-sm mt-1 flex-1">เขียนบท ถ่ายทำ และตัดต่อ</p><button class="open-modal mt-4 w-full py-2 rounded-lg bg-navy text-white hover:bg-navy-700">ดูรายละเอียด</button></div>
+    </article>
+
+    <article class="card border border-slate-200 rounded-2xl overflow-hidden flex flex-col" data-cat="creative" data-title="ค่ายผู้นำเยาวชน: โครงการลดขยะในโรงเรียน" data-desc="ออกแบบและนำเสนอโครงการคัดแยกขยะในโรงเรียนในค่ายผู้นำเยาวชน ทีมได้รับรางวัลโครงการยอดเยี่ยม และโรงเรียนนำไปใช้จริงในปีถัดมา">
+      <!-- เปลี่ยนเป็นรูปผลงานที่ 6: images/project-6.jpg -->
+      <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=80" alt="ค่ายผู้นำเยาวชน" class="w-full aspect-video object-cover">
+      <div class="p-5 flex flex-col flex-1"><span class="text-xs font-medium text-navy-700">กิจกรรม/สร้างสรรค์</span><h3 class="font-head font-semibold text-navy mt-1">โครงการลดขยะในโรงเรียน</h3><p class="text-sm mt-1 flex-1">รางวัลโครงการยอดเยี่ยม ค่ายผู้นำเยาวชน</p><button class="open-modal mt-4 w-full py-2 rounded-lg bg-navy text-white hover:bg-navy-700">ดูรายละเอียด</button></div>
+    </article>
+
+  </div>
+</main>
+
+<!-- ===== MODAL ===== -->
+<div id="modal" class="hidden fixed inset-0 z-50 bg-black/70 flex items-center justify-center p-4">
+  <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-auto relative">
+    <button id="closeModal" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-white/90 text-navy text-xl shadow" aria-label="ปิด">✕</button>
+    <!-- รูปใหญ่ใน Modal จะดึงจากรูปของการ์ดโดยอัตโนมัติ ไม่ต้องแก้ตรงนี้ -->
+    <img id="mImg" src="" alt="" class="w-full aspect-video object-cover">
+    <div class="p-6"><h3 id="mTitle" class="font-head text-2xl font-semibold text-navy"></h3><p id="mDesc" class="mt-3"></p></div>
+  </div>
+</div>
+
+<!-- ===== FOOTER (เหมือนกันทุกหน้า) ===== -->
+<footer class="bg-navy text-white/80 mt-8">
+  <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row justify-between gap-4 text-sm">
+    <div><p class="font-head font-semibold text-white">นาย อนาวิล ปานนอก</p><p>โรงเรียนเตรียมอุดมศึกษาพัฒนาการรัชดา</p></div>
+    <div class="flex gap-4"><a href="index.html" class="hover:text-white">หน้าแรก</a><a href="about.html" class="hover:text-white">ประวัติ</a><a href="projects.html" class="hover:text-white">ผลงาน</a><a href="activities.html" class="hover:text-white">กิจกรรม</a><a href="contact.html" class="hover:text-white">ติดต่อ</a></div>
+    <p>© 2569 Anawin Pannok</p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('menuBtn').onclick = () => document.getElementById('menu').classList.toggle('hidden');
+  document.querySelectorAll('img').forEach(i => i.onerror = () => { i.onerror = null; i.src = 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450"><rect width="100%" height="100%" fill="#E8EDF8"/><text x="50%" y="50%" fill="#0B1F4B" font-size="28" text-anchor="middle">Image</text></svg>'); });
+
+  // กรองหมวดหมู่
+  const btns = document.querySelectorAll('.filter-btn'), cards = document.querySelectorAll('.card');
+  btns.forEach(b => b.onclick = () => {
+    btns.forEach(x => x.className = 'filter-btn px-5 py-2 rounded-full bg-navy-100 text-navy font-medium');
+    b.className = 'filter-btn px-5 py-2 rounded-full bg-navy text-white font-medium';
+    cards.forEach(c => c.classList.toggle('hidden', b.dataset.f !== 'all' && c.dataset.cat !== b.dataset.f));
+  });
+
+  // Modal
+  const modal = document.getElementById('modal');
+  document.querySelectorAll('.open-modal').forEach(b => b.onclick = () => {
+    const c = b.closest('.card'), img = c.querySelector('img');
+    document.getElementById('mImg').src = img.src.replace('w=800', 'w=1400');
+    document.getElementById('mImg').alt = img.alt;
+    document.getElementById('mTitle').textContent = c.dataset.title;
+    document.getElementById('mDesc').textContent = c.dataset.desc;
+    modal.classList.remove('hidden');
+  });
+  const close = () => modal.classList.add('hidden');
+  document.getElementById('closeModal').onclick = close;
+  modal.onclick = e => { if (e.target === modal) close(); };
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+</script>
+</body>
+</html>

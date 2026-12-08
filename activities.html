@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>กิจกรรมและเกียรติบัตร | อนาวิล ปานนอก</title>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@500;600;700&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = { theme: { extend: {
+      colors: { navy: { DEFAULT: '#0B1F4B', 700: '#1B3A7A', 100: '#E8EDF8' } },
+      fontFamily: { sans: ['Sarabun', 'sans-serif'], head: ['Prompt', 'sans-serif'] }
+    } } }
+  </script>
+</head>
+<body class="font-sans text-slate-700 bg-white">
+
+<!-- ===== NAVBAR (เหมือนกันทุกหน้า) ===== -->
+<header class="bg-navy sticky top-0 z-40 shadow">
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+    <a href="index.html" class="font-head font-semibold text-white">อนาวิล ปานนอก</a>
+    <button id="menuBtn" class="md:hidden text-white text-2xl" aria-label="เปิดเมนู">☰</button>
+    <nav id="menu" class="hidden md:flex flex-col md:flex-row gap-1 absolute md:static top-16 left-0 right-0 bg-navy p-3 md:p-0">
+      <a href="index.html" class="px-4 py-2 rounded-md text-white/80 hover:text-white hover:bg-navy-700">หน้าแรก</a>
+      <a href="about.html" class="px-4 py-2 rounded-md text-white/80 hover:text-white hover:bg-navy-700">ประวัติ</a>
+      <a href="projects.html" class="px-4 py-2 rounded-md text-white/80 hover:text-white hover:bg-navy-700">ผลงาน</a>
+      <a href="activities.html" class="px-4 py-2 rounded-md bg-white text-navy font-medium">กิจกรรม</a>
+      <a href="contact.html" class="px-4 py-2 rounded-md text-white/80 hover:text-white hover:bg-navy-700">ติดต่อ</a>
+    </nav>
+  </div>
+</header>
+
+<main class="max-w-6xl mx-auto px-4 py-14">
+  <h1 class="font-head text-3xl md:text-4xl font-bold text-navy mb-10">กิจกรรมและเกียรติบัตร</h1>
+
+  <!-- ===== แกลเลอรีกิจกรรม ===== -->
+  <h2 class="font-head text-2xl font-semibold text-navy mb-5">แกลเลอรีกิจกรรม</h2>
+  <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+    <figure>
+      <!-- เปลี่ยนเป็นรูปกิจกรรมที่ 1: images/activity-1.jpg -->
+      <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=80" alt="ค่ายวิชาการ" class="zoom w-full aspect-square object-cover rounded-xl cursor-zoom-in">
+      <figcaption class="text-sm mt-2">ค่ายวิชาการวิทยาศาสตร์</figcaption>
+    </figure>
+    <figure>
+      <!-- เปลี่ยนเป็นรูปกิจกรรมที่ 2: images/activity-2.jpg -->
+      <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=800&q=80" alt="จิตอาสา" class="zoom w-full aspect-square object-cover rounded-xl cursor-zoom-in">
+      <figcaption class="text-sm mt-2">จิตอาสาพัฒนาชุมชน</figcaption>
+    </figure>
+    <figure>
+      <!-- เปลี่ยนเป็นรูปกิจกรรมที่ 3: images/activity-3.jpg -->
+      <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=800&q=80" alt="ทำงานเป็นทีม" class="zoom w-full aspect-square object-cover rounded-xl cursor-zoom-in">
+      <figcaption class="text-sm mt-2">กิจกรรมทีมและภาวะผู้นำ</figcaption>
+    </figure>
+    <figure>
+      <!-- เปลี่ยนเป็นรูปกิจกรรมที่ 4: images/activity-4.jpg -->
+      <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80" alt="อบรมการเขียนโปรแกรม" class="zoom w-full aspect-square object-cover rounded-xl cursor-zoom-in">
+      <figcaption class="text-sm mt-2">อบรมการเขียนโปรแกรม</figcaption>
+    </figure>
+    <figure>
+      <!-- เปลี่ยนเป็นรูปกิจกรรมที่ 5: images/activity-5.jpg -->
+      <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=80" alt="สอนน้อง" class="zoom w-full aspect-square object-cover rounded-xl cursor-zoom-in">
+      <figcaption class="text-sm mt-2">โครงการสอนน้อง</figcaption>
+    </figure>
+    <figure>
+      <!-- เปลี่ยนเป็นรูปกิจกรรมที่ 6: images/activity-6.jpg -->
+      <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=800&q=80" alt="กิจกรรมในห้องเรียน" class="zoom w-full aspect-square object-cover rounded-xl cursor-zoom-in">
+      <figcaption class="text-sm mt-2">กิจกรรมในห้องเรียน</figcaption>
+    </figure>
+  </div>
+
+  <!-- ===== เกียรติบัตร ===== -->
+  <h2 class="font-head text-2xl font-semibold text-navy mt-16 mb-5">เกียรติบัตร</h2>
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+    <figure>
+      <!-- เปลี่ยนเป็นรูปเกียรติบัตรที่ 1: images/cert-1.jpg -->
+      <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=800&q=80" alt="เกียรติบัตรที่ 1" class="zoom w-full aspect-video object-cover rounded-xl border-4 border-navy-100 cursor-zoom-in">
+      <figcaption class="text-sm mt-2">ชนะเลิศโครงงานวิทยาศาสตร์</figcaption>
+    </figure>
+    <figure>
+      <!-- เปลี่ยนเป็นรูปเกียรติบัตรที่ 2: images/cert-2.jpg -->
+      <img src="https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&w=800&q=80" alt="เกียรติบัตรที่ 2" class="zoom w-full aspect-video object-cover rounded-xl border-4 border-navy-100 cursor-zoom-in">
+      <figcaption class="text-sm mt-2">ผ่านการอบรม Python</figcaption>
+    </figure>
+    <figure>
+      <!-- เปลี่ยนเป็นรูปเกียรติบัตรที่ 3: images/cert-3.jpg -->
+      <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=800&q=80" alt="เกียรติบัตรที่ 3" class="zoom w-full aspect-video object-cover rounded-xl border-4 border-navy-100 cursor-zoom-in">
+      <figcaption class="text-sm mt-2">รางวัลโครงการยอดเยี่ยม</figcaption>
+    </figure>
+    <figure>
+      <!-- เปลี่ยนเป็นรูปเกียรติบัตรที่ 4: images/cert-4.jpg -->
+      <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=800&q=80" alt="เกียรติบัตรที่ 4" class="zoom w-full aspect-video object-cover rounded-xl border-4 border-navy-100 cursor-zoom-in">
+      <figcaption class="text-sm mt-2">จิตอาสา 60 ชั่วโมง</figcaption>
+    </figure>
+  </div>
+</main>
+
+<!-- ===== LIGHTBOX ===== -->
+<div id="lightbox" class="hidden fixed inset-0 z-50 bg-black/85 flex items-center justify-center p-4 cursor-zoom-out">
+  <button class="absolute top-4 right-4 text-white text-3xl" aria-label="ปิด">✕</button>
+  <img id="lbImg" src="" alt="" class="max-w-full max-h-[90vh] object-contain rounded-lg">
+</div>
+
+<!-- ===== FOOTER (เหมือนกันทุกหน้า) ===== -->
+<footer class="bg-navy text-white/80 mt-8">
+  <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row justify-between gap-4 text-sm">
+    <div><p class="font-head font-semibold text-white">นาย อนาวิล ปานนอก</p><p>โรงเรียนเตรียมอุดมศึกษาพัฒนาการรัชดา</p></div>
+    <div class="flex gap-4"><a href="index.html" class="hover:text-white">หน้าแรก</a><a href="about.html" class="hover:text-white">ประวัติ</a><a href="projects.html" class="hover:text-white">ผลงาน</a><a href="activities.html" class="hover:text-white">กิจกรรม</a><a href="contact.html" class="hover:text-white">ติดต่อ</a></div>
+    <p>© 2569 Anawin Pannok</p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('menuBtn').onclick = () => document.getElementById('menu').classList.toggle('hidden');
+  document.querySelectorAll('img').forEach(i => i.onerror = () => { i.onerror = null; i.src = 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450"><rect width="100%" height="100%" fill="#E8EDF8"/><text x="50%" y="50%" fill="#0B1F4B" font-size="28" text-anchor="middle">Image</text></svg>'); });
+
+  // Lightbox: คลิกรูปเพื่อขยาย คลิกพื้นหลัง/กด Esc เพื่อปิด
+  const lb = document.getElementById('lightbox'), lbImg = document.getElementById('lbImg');
+  document.querySelectorAll('.zoom').forEach(img => img.onclick = () => {
+    lbImg.src = img.src.replace('w=800', 'w=1600'); lbImg.alt = img.alt; lb.classList.remove('hidden');
+  });
+  lb.onclick = () => lb.classList.add('hidden');
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.add('hidden'); });
+</script>
+</body>
+</html>

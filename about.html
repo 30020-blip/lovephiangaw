@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ประวัติส่วนตัว | อนาวิล ปานนอก</title>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@500;600;700&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = { theme: { extend: {
+      colors: { navy: { DEFAULT: '#0B1F4B', 700: '#1B3A7A', 100: '#E8EDF8' } },
+      fontFamily: { sans: ['Sarabun', 'sans-serif'], head: ['Prompt', 'sans-serif'] }
+    } } }
+  </script>
+</head>
+<body class="font-sans text-slate-700 bg-white">
+
+<!-- ===== NAVBAR (เหมือนกันทุกหน้า) ===== -->
+<header class="bg-navy sticky top-0 z-40 shadow">
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+    <a href="index.html" class="font-head font-semibold text-white">อนาวิล ปานนอก</a>
+    <button id="menuBtn" class="md:hidden text-white text-2xl" aria-label="เปิดเมนู">☰</button>
+    <nav id="menu" class="hidden md:flex flex-col md:flex-row gap-1 absolute md:static top-16 left-0 right-0 bg-navy p-3 md:p-0">
+      <a href="index.html" class="px-4 py-2 rounded-md text-white/80 hover:text-white hover:bg-navy-700">หน้าแรก</a>
+      <a href="about.html" class="px-4 py-2 rounded-md bg-white text-navy font-medium">ประวัติ</a>
+      <a href="projects.html" class="px-4 py-2 rounded-md text-white/80 hover:text-white hover:bg-navy-700">ผลงาน</a>
+      <a href="activities.html" class="px-4 py-2 rounded-md text-white/80 hover:text-white hover:bg-navy-700">กิจกรรม</a>
+      <a href="contact.html" class="px-4 py-2 rounded-md text-white/80 hover:text-white hover:bg-navy-700">ติดต่อ</a>
+    </nav>
+  </div>
+</header>
+
+<main class="max-w-6xl mx-auto px-4 py-14">
+  <h1 class="font-head text-3xl md:text-4xl font-bold text-navy mb-10">ประวัติส่วนตัว</h1>
+
+  <div class="grid md:grid-cols-5 gap-10">
+    <div class="md:col-span-2">
+      <!-- เปลี่ยนเป็นรูปถ่ายของคุณ/บรรยากาศการเรียน: images/about.jpg -->
+      <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" alt="บรรยากาศการเรียน" class="w-full aspect-square object-cover rounded-3xl shadow-lg">
+    </div>
+    <div class="md:col-span-3 space-y-8">
+      <section>
+        <h2 class="font-head text-xl font-semibold text-navy mb-2">ข้อมูลทั่วไป</h2>
+        <p>นาย อนาวิล ปานนอก อายุ 17 ปี ชอบแก้ปัญหาด้วยตรรกะและลงมือสร้างสิ่งที่ใช้งานได้จริง ทั้งโครงงานวิทยาศาสตร์และการเขียนโปรแกรม</p>
+      </section>
+      <section>
+        <h2 class="font-head text-xl font-semibold text-navy mb-3">การศึกษา</h2>
+        <div class="border-l-4 border-navy pl-4">
+          <p class="font-semibold">โรงเรียนเตรียมอุดมศึกษาพัฒนาการรัชดา</p>
+          <p class="text-sm">มัธยมศึกษาปีที่ 4–6 แผนการเรียนวิทยาศาสตร์–คณิตศาสตร์</p>
+          <p class="mt-2 inline-block bg-navy-100 text-navy font-semibold px-3 py-1 rounded-md">GPAX 3.85 <!-- แก้เป็นเกรดจริง --></p>
+        </div>
+      </section>
+      <section class="bg-navy-100 rounded-2xl p-6">
+        <h2 class="font-head text-xl font-semibold text-navy mb-2">Statement of Purpose</h2>
+        <p>ผมอยากเป็นวิศวกรคอมพิวเตอร์ที่นำเทคโนโลยีมาช่วยแก้ปัญหาใกล้ตัว จากแอปจัดการการบ้านที่ผมสร้างขึ้นและใช้งานจริงกับเพื่อนในห้อง ผมเรียนรู้ว่าการออกแบบที่ดีเริ่มจากการฟังผู้ใช้ ผมจึงต้องการเรียนรู้พื้นฐานทางวิศวกรรมอย่างลึกซึ้ง เพื่อสร้างระบบที่เชื่อถือได้และเป็นประโยชน์ต่อสังคม</p>
+      </section>
+    </div>
+  </div>
+
+  <section class="mt-16">
+    <h2 class="font-head text-2xl font-semibold text-navy mb-6">ทักษะความสามารถ</h2>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+      <div class="border border-slate-200 rounded-2xl p-5 text-center"><div class="text-4xl mb-2">💻</div><p class="font-semibold text-navy">เขียนโปรแกรม</p><p class="text-sm">HTML, JavaScript, Python</p></div>
+      <div class="border border-slate-200 rounded-2xl p-5 text-center"><div class="text-4xl mb-2">🔬</div><p class="font-semibold text-navy">วิทยาศาสตร์</p><p class="text-sm">ทดลอง วิเคราะห์ข้อมูล</p></div>
+      <div class="border border-slate-200 rounded-2xl p-5 text-center"><div class="text-4xl mb-2">🗣️</div><p class="font-semibold text-navy">การสื่อสาร</p><p class="text-sm">นำเสนอ ภาษาอังกฤษ</p></div>
+      <div class="border border-slate-200 rounded-2xl p-5 text-center"><div class="text-4xl mb-2">🤝</div><p class="font-semibold text-navy">ทำงานเป็นทีม</p><p class="text-sm">ภาวะผู้นำ จิตอาสา</p></div>
+    </div>
+  </section>
+</main>
+
+<!-- ===== FOOTER (เหมือนกันทุกหน้า) ===== -->
+<footer class="bg-navy text-white/80 mt-8">
+  <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row justify-between gap-4 text-sm">
+    <div><p class="font-head font-semibold text-white">นาย อนาวิล ปานนอก</p><p>โรงเรียนเตรียมอุดมศึกษาพัฒนาการรัชดา</p></div>
+    <div class="flex gap-4"><a href="index.html" class="hover:text-white">หน้าแรก</a><a href="about.html" class="hover:text-white">ประวัติ</a><a href="projects.html" class="hover:text-white">ผลงาน</a><a href="activities.html" class="hover:text-white">กิจกรรม</a><a href="contact.html" class="hover:text-white">ติดต่อ</a></div>
+    <p>© 2569 Anawin Pannok</p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('menuBtn').onclick = () => document.getElementById('menu').classList.toggle('hidden');
+  document.querySelectorAll('img').forEach(i => i.onerror = () => { i.onerror = null; i.src = 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450"><rect width="100%" height="100%" fill="#E8EDF8"/><text x="50%" y="50%" fill="#0B1F4B" font-size="28" text-anchor="middle">Image</text></svg>'); });
+</script>
+</body>
+</html>
